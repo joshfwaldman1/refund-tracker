@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-16T06:39:02",
+ "built_at": "2026-12-16T21:49:45",
  "as_of": "2026-12-16",
  "ledger_start": "2025-01-20",
  "households_millions": 132.0,
@@ -7,17 +7,17 @@
   "refund_boost": 377,
   "fuel_cost": 1016,
   "tariff_cost": 2894,
-  "debt_cost": 126,
-  "debt_cost_nominal": 2010,
-  "total_cost": 4036,
-  "net": -3659,
-  "cost_per_refund_dollar": 10.71,
+  "debt_cost": 94,
+  "debt_cost_nominal": 1964,
+  "total_cost": 4004,
+  "net": -3627,
+  "cost_per_refund_dollar": 10.62,
   "aggregate": {
    "refund_boost_billion": 49.78,
    "fuel_billion": 134.2,
    "tariff_billion": 382.0,
-   "debt_billion": 16.6,
-   "debt_nominal_billion": 265.3
+   "debt_billion": 12.4,
+   "debt_nominal_billion": 259.3
   }
  },
  "refunds": {
@@ -402,27 +402,27 @@
   ]
  },
  "debt": {
-  "per_household": 2010,
-  "aggregate_billion": 265.3,
-  "ratio_only_per_household": 126,
-  "ratio_only_billion": 16.6,
-  "mortgage_ratio_only_per_household": 512,
-  "consumer_ratio_only_per_household": -387,
-  "ratio_only_annual_billion": -2.5,
-  "mortgage_ratio_only_annual_billion": 31.4,
-  "mortgage_per_household": 1500,
-  "consumer_per_household": 509,
-  "annual_increase_billion": 232.9,
-  "annual_increase_per_household": 1764,
-  "latest_published_quarter": "2026Q2",
-  "latest_published_increase_billion": 171.5,
-  "ratio_base": 11.12,
-  "ratio_latest": 11.11,
-  "mortgage_ratio_base": 5.69,
-  "mortgage_ratio_latest": 5.83,
-  "consumer_ratio_base": 5.43,
-  "consumer_ratio_latest": 5.28,
-  "base_annual_billion": 2488.9,
+  "per_household": 1964,
+  "aggregate_billion": 259.3,
+  "ratio_only_per_household": 94,
+  "ratio_only_billion": 12.4,
+  "mortgage_ratio_only_per_household": 504,
+  "consumer_ratio_only_per_household": -410,
+  "ratio_only_annual_billion": 1.9,
+  "mortgage_ratio_only_annual_billion": 36.7,
+  "mortgage_per_household": 1486,
+  "consumer_per_household": 478,
+  "annual_increase_billion": 236.4,
+  "annual_increase_per_household": 1791,
+  "latest_published_quarter": "2026Q3",
+  "latest_published_increase_billion": 205.3,
+  "ratio_base": 11.06,
+  "ratio_latest": 11.07,
+  "mortgage_ratio_base": 5.66,
+  "mortgage_ratio_latest": 5.82,
+  "consumer_ratio_base": 5.4,
+  "consumer_ratio_latest": 5.25,
+  "base_annual_billion": 2474.7,
   "interest_payments": {
    "base_month": "2024-12",
    "base_billion": 556.3,
@@ -435,73 +435,73 @@
    {
     "quarter": "2025Q1",
     "published": true,
-    "ratio": 11.11,
-    "annual_billion": 2511.7,
-    "increase_annual_billion": 22.7,
-    "ratio_only_increase_annual_billion": -3.8,
+    "ratio": 11.08,
+    "annual_billion": 2505.8,
+    "increase_annual_billion": 31.1,
+    "ratio_only_increase_annual_billion": 4.6,
     "share_elapsed": 1.0
    },
    {
     "quarter": "2025Q2",
     "published": true,
-    "ratio": 11.12,
-    "annual_billion": 2548.0,
-    "increase_annual_billion": 59.0,
-    "ratio_only_increase_annual_billion": 0.4,
+    "ratio": 11.07,
+    "annual_billion": 2534.8,
+    "increase_annual_billion": 60.1,
+    "ratio_only_increase_annual_billion": 1.8,
     "share_elapsed": 1.0
    },
    {
     "quarter": "2025Q3",
     "published": true,
-    "ratio": 11.23,
-    "annual_billion": 2596.2,
-    "increase_annual_billion": 107.3,
-    "ratio_only_increase_annual_billion": 23.9,
+    "ratio": 11.17,
+    "annual_billion": 2582.9,
+    "increase_annual_billion": 108.2,
+    "ratio_only_increase_annual_billion": 25.3,
     "share_elapsed": 1.0
    },
    {
     "quarter": "2025Q4",
     "published": true,
-    "ratio": 11.32,
-    "annual_billion": 2638.6,
-    "increase_annual_billion": 149.7,
-    "ratio_only_increase_annual_billion": 44.8,
+    "ratio": 11.23,
+    "annual_billion": 2617.0,
+    "increase_annual_billion": 142.4,
+    "ratio_only_increase_annual_billion": 38.4,
     "share_elapsed": 1.0
    },
    {
     "quarter": "2026Q1",
     "published": true,
-    "ratio": 11.16,
-    "annual_billion": 2643.0,
-    "increase_annual_billion": 154.1,
-    "ratio_only_increase_annual_billion": 8.2,
+    "ratio": 11.04,
+    "annual_billion": 2614.5,
+    "increase_annual_billion": 139.8,
+    "ratio_only_increase_annual_billion": -4.6,
     "share_elapsed": 1.0
    },
    {
     "quarter": "2026Q2",
     "published": true,
-    "ratio": 11.11,
-    "annual_billion": 2660.4,
-    "increase_annual_billion": 171.5,
-    "ratio_only_increase_annual_billion": -2.5,
+    "ratio": 10.97,
+    "annual_billion": 2627.0,
+    "increase_annual_billion": 152.3,
+    "ratio_only_increase_annual_billion": -19.5,
     "share_elapsed": 1.0
    },
    {
     "quarter": "2026Q3",
-    "published": false,
-    "ratio": 11.11,
-    "annual_billion": 2690.6,
-    "increase_annual_billion": 201.7,
-    "ratio_only_increase_annual_billion": -2.5,
+    "published": true,
+    "ratio": 11.07,
+    "annual_billion": 2680.0,
+    "increase_annual_billion": 205.3,
+    "ratio_only_increase_annual_billion": 1.9,
     "share_elapsed": 1.0
    },
    {
     "quarter": "2026Q4",
     "published": false,
-    "ratio": 11.11,
-    "annual_billion": 2721.9,
-    "increase_annual_billion": 232.9,
-    "ratio_only_increase_annual_billion": -2.5,
+    "ratio": 11.07,
+    "annual_billion": 2711.1,
+    "increase_annual_billion": 236.4,
+    "ratio_only_increase_annual_billion": 1.9,
     "share_elapsed": 0.84
    }
   ]
@@ -705,595 +705,595 @@
    "date": "2025-01-27",
    "fuel": 0,
    "tariffs": 0,
-   "debt": -1
+   "debt": 1
   },
   {
    "date": "2025-02-03",
    "fuel": 0,
    "tariffs": 0,
-   "debt": -1
+   "debt": 1
   },
   {
    "date": "2025-02-10",
    "fuel": 0,
    "tariffs": 0,
-   "debt": -2
+   "debt": 2
   },
   {
    "date": "2025-02-17",
    "fuel": 0,
    "tariffs": 0,
-   "debt": -2
+   "debt": 3
   },
   {
    "date": "2025-02-24",
    "fuel": 0,
    "tariffs": 0,
-   "debt": -3
+   "debt": 3
   },
   {
    "date": "2025-03-03",
    "fuel": 0,
    "tariffs": 1,
-   "debt": -3
+   "debt": 4
   },
   {
    "date": "2025-03-10",
    "fuel": 0,
    "tariffs": 3,
-   "debt": -4
+   "debt": 5
   },
   {
    "date": "2025-03-17",
    "fuel": 0,
    "tariffs": 5,
-   "debt": -5
+   "debt": 6
   },
   {
    "date": "2025-03-24",
    "fuel": 0,
    "tariffs": 7,
-   "debt": -5
+   "debt": 6
   },
   {
    "date": "2025-03-31",
    "fuel": 0,
    "tariffs": 8,
-   "debt": -6
+   "debt": 7
   },
   {
    "date": "2025-04-07",
    "fuel": 0,
    "tariffs": 24,
-   "debt": -6
+   "debt": 7
   },
   {
    "date": "2025-04-14",
    "fuel": 0,
    "tariffs": 39,
-   "debt": -6
+   "debt": 7
   },
   {
    "date": "2025-04-21",
    "fuel": 0,
    "tariffs": 54,
-   "debt": -6
+   "debt": 8
   },
   {
    "date": "2025-04-28",
    "fuel": 0,
    "tariffs": 69,
-   "debt": -5
+   "debt": 8
   },
   {
    "date": "2025-05-05",
    "fuel": 0,
    "tariffs": 92,
-   "debt": -5
+   "debt": 8
   },
   {
    "date": "2025-05-12",
    "fuel": 0,
    "tariffs": 118,
-   "debt": -5
+   "debt": 8
   },
   {
    "date": "2025-05-19",
    "fuel": 0,
    "tariffs": 144,
-   "debt": -5
+   "debt": 9
   },
   {
    "date": "2025-05-26",
    "fuel": 0,
    "tariffs": 170,
-   "debt": -5
+   "debt": 9
   },
   {
    "date": "2025-06-02",
    "fuel": 0,
    "tariffs": 199,
-   "debt": -5
+   "debt": 9
   },
   {
    "date": "2025-06-09",
    "fuel": 0,
    "tariffs": 233,
-   "debt": -5
+   "debt": 9
   },
   {
    "date": "2025-06-16",
    "fuel": 0,
    "tariffs": 267,
-   "debt": -5
+   "debt": 10
   },
   {
    "date": "2025-06-23",
    "fuel": 0,
    "tariffs": 302,
-   "debt": -5
+   "debt": 10
   },
   {
    "date": "2025-06-30",
    "fuel": 0,
    "tariffs": 336,
-   "debt": -5
+   "debt": 10
   },
   {
    "date": "2025-07-07",
    "fuel": 0,
    "tariffs": 372,
-   "debt": -1
+   "debt": 14
   },
   {
    "date": "2025-07-14",
    "fuel": 0,
    "tariffs": 407,
-   "debt": 2
+   "debt": 18
   },
   {
    "date": "2025-07-21",
    "fuel": 0,
    "tariffs": 443,
-   "debt": 5
+   "debt": 21
   },
   {
    "date": "2025-07-28",
    "fuel": 0,
    "tariffs": 479,
-   "debt": 9
+   "debt": 25
   },
   {
    "date": "2025-08-04",
    "fuel": 0,
    "tariffs": 516,
-   "debt": 12
+   "debt": 29
   },
   {
    "date": "2025-08-11",
    "fuel": 0,
    "tariffs": 554,
-   "debt": 16
+   "debt": 32
   },
   {
    "date": "2025-08-18",
    "fuel": 0,
    "tariffs": 593,
-   "debt": 19
+   "debt": 36
   },
   {
    "date": "2025-08-25",
    "fuel": 0,
    "tariffs": 631,
-   "debt": 23
+   "debt": 39
   },
   {
    "date": "2025-09-01",
    "fuel": 0,
    "tariffs": 670,
-   "debt": 26
+   "debt": 43
   },
   {
    "date": "2025-09-08",
    "fuel": 0,
    "tariffs": 710,
-   "debt": 30
+   "debt": 47
   },
   {
    "date": "2025-09-15",
    "fuel": 0,
    "tariffs": 751,
-   "debt": 33
+   "debt": 50
   },
   {
    "date": "2025-09-22",
    "fuel": 0,
    "tariffs": 791,
-   "debt": 36
+   "debt": 54
   },
   {
    "date": "2025-09-29",
    "fuel": 0,
    "tariffs": 831,
-   "debt": 40
+   "debt": 58
   },
   {
    "date": "2025-10-06",
    "fuel": 0,
    "tariffs": 874,
-   "debt": 46
+   "debt": 63
   },
   {
    "date": "2025-10-13",
    "fuel": 0,
    "tariffs": 918,
-   "debt": 52
+   "debt": 68
   },
   {
    "date": "2025-10-20",
    "fuel": 0,
    "tariffs": 961,
-   "debt": 59
+   "debt": 74
   },
   {
    "date": "2025-10-27",
    "fuel": 0,
    "tariffs": 1005,
-   "debt": 65
+   "debt": 80
   },
   {
    "date": "2025-11-03",
    "fuel": 0,
    "tariffs": 1048,
-   "debt": 72
+   "debt": 85
   },
   {
    "date": "2025-11-10",
    "fuel": 0,
    "tariffs": 1090,
-   "debt": 78
+   "debt": 91
   },
   {
    "date": "2025-11-17",
    "fuel": 0,
    "tariffs": 1133,
-   "debt": 85
+   "debt": 96
   },
   {
    "date": "2025-11-24",
    "fuel": 0,
    "tariffs": 1176,
-   "debt": 91
+   "debt": 102
   },
   {
    "date": "2025-12-01",
    "fuel": 0,
    "tariffs": 1217,
-   "debt": 98
+   "debt": 107
   },
   {
    "date": "2025-12-08",
    "fuel": 0,
    "tariffs": 1254,
-   "debt": 104
+   "debt": 113
   },
   {
    "date": "2025-12-15",
    "fuel": 0,
    "tariffs": 1292,
-   "debt": 110
+   "debt": 118
   },
   {
    "date": "2025-12-22",
    "fuel": 0,
    "tariffs": 1329,
-   "debt": 117
+   "debt": 124
   },
   {
    "date": "2025-12-29",
    "fuel": 0,
    "tariffs": 1366,
-   "debt": 123
+   "debt": 129
   },
   {
    "date": "2026-01-05",
    "fuel": 0,
    "tariffs": 1403,
-   "debt": 126
+   "debt": 130
   },
   {
    "date": "2026-01-12",
    "fuel": 0,
    "tariffs": 1440,
-   "debt": 127
+   "debt": 130
   },
   {
    "date": "2026-01-19",
    "fuel": 0,
    "tariffs": 1478,
-   "debt": 128
+   "debt": 129
   },
   {
    "date": "2026-01-26",
    "fuel": 0,
    "tariffs": 1515,
-   "debt": 130
+   "debt": 128
   },
   {
    "date": "2026-02-02",
    "fuel": 0,
    "tariffs": 1553,
-   "debt": 131
+   "debt": 128
   },
   {
    "date": "2026-02-09",
    "fuel": 0,
    "tariffs": 1590,
-   "debt": 132
+   "debt": 127
   },
   {
    "date": "2026-02-16",
    "fuel": 0,
    "tariffs": 1627,
-   "debt": 133
+   "debt": 126
   },
   {
    "date": "2026-02-23",
    "fuel": 0,
    "tariffs": 1663,
-   "debt": 135
+   "debt": 126
   },
   {
    "date": "2026-03-02",
    "fuel": 1,
    "tariffs": 1698,
-   "debt": 136
+   "debt": 125
   },
   {
    "date": "2026-03-09",
    "fuel": 16,
    "tariffs": 1726,
-   "debt": 137
+   "debt": 124
   },
   {
    "date": "2026-03-16",
    "fuel": 34,
    "tariffs": 1754,
-   "debt": 138
+   "debt": 124
   },
   {
    "date": "2026-03-23",
    "fuel": 58,
    "tariffs": 1782,
-   "debt": 139
+   "debt": 123
   },
   {
    "date": "2026-03-30",
    "fuel": 82,
    "tariffs": 1810,
-   "debt": 141
+   "debt": 122
   },
   {
    "date": "2026-04-06",
    "fuel": 109,
    "tariffs": 1838,
-   "debt": 140
+   "debt": 120
   },
   {
    "date": "2026-04-13",
    "fuel": 135,
    "tariffs": 1867,
-   "debt": 140
+   "debt": 117
   },
   {
    "date": "2026-04-20",
    "fuel": 158,
    "tariffs": 1896,
-   "debt": 140
+   "debt": 114
   },
   {
    "date": "2026-04-27",
    "fuel": 181,
    "tariffs": 1924,
-   "debt": 139
+   "debt": 111
   },
   {
    "date": "2026-05-04",
    "fuel": 211,
    "tariffs": 1951,
-   "debt": 139
+   "debt": 108
   },
   {
    "date": "2026-05-11",
    "fuel": 242,
    "tariffs": 1975,
-   "debt": 139
+   "debt": 106
   },
   {
    "date": "2026-05-18",
    "fuel": 272,
    "tariffs": 1999,
-   "debt": 138
+   "debt": 103
   },
   {
    "date": "2026-05-25",
    "fuel": 301,
    "tariffs": 2024,
-   "debt": 138
+   "debt": 100
   },
   {
    "date": "2026-06-01",
    "fuel": 326,
    "tariffs": 2049,
-   "debt": 137
+   "debt": 97
   },
   {
    "date": "2026-06-08",
    "fuel": 349,
    "tariffs": 2077,
-   "debt": 137
+   "debt": 94
   },
   {
    "date": "2026-06-15",
    "fuel": 369,
    "tariffs": 2105,
-   "debt": 137
+   "debt": 91
   },
   {
    "date": "2026-06-22",
    "fuel": 385,
    "tariffs": 2133,
-   "debt": 136
+   "debt": 89
   },
   {
    "date": "2026-06-29",
    "fuel": 399,
    "tariffs": 2162,
-   "debt": 136
+   "debt": 86
   },
   {
    "date": "2026-07-06",
    "fuel": 412,
    "tariffs": 2191,
-   "debt": 136
+   "debt": 86
   },
   {
    "date": "2026-07-13",
    "fuel": 427,
    "tariffs": 2220,
-   "debt": 135
+   "debt": 86
   },
   {
    "date": "2026-07-20",
    "fuel": 447,
    "tariffs": 2250,
-   "debt": 135
+   "debt": 86
   },
   {
    "date": "2026-07-27",
    "fuel": 470,
    "tariffs": 2279,
-   "debt": 135
+   "debt": 86
   },
   {
    "date": "2026-08-03",
    "fuel": 492,
    "tariffs": 2307,
-   "debt": 134
+   "debt": 87
   },
   {
    "date": "2026-08-10",
    "fuel": 514,
    "tariffs": 2334,
-   "debt": 134
+   "debt": 87
   },
   {
    "date": "2026-08-17",
    "fuel": 537,
    "tariffs": 2361,
-   "debt": 134
+   "debt": 87
   },
   {
    "date": "2026-08-24",
    "fuel": 563,
    "tariffs": 2388,
-   "debt": 133
+   "debt": 87
   },
   {
    "date": "2026-08-31",
    "fuel": 587,
    "tariffs": 2415,
-   "debt": 133
+   "debt": 88
   },
   {
    "date": "2026-09-07",
    "fuel": 615,
    "tariffs": 2446,
-   "debt": 132
+   "debt": 88
   },
   {
    "date": "2026-09-14",
    "fuel": 648,
    "tariffs": 2477,
-   "debt": 132
+   "debt": 88
   },
   {
    "date": "2026-09-21",
    "fuel": 685,
    "tariffs": 2508,
-   "debt": 132
+   "debt": 89
   },
   {
    "date": "2026-09-28",
    "fuel": 721,
    "tariffs": 2539,
-   "debt": 131
+   "debt": 89
   },
   {
    "date": "2026-10-05",
    "fuel": 755,
    "tariffs": 2571,
-   "debt": 131
+   "debt": 89
   },
   {
    "date": "2026-10-12",
    "fuel": 788,
    "tariffs": 2602,
-   "debt": 131
+   "debt": 89
   },
   {
    "date": "2026-10-19",
    "fuel": 821,
    "tariffs": 2633,
-   "debt": 130
+   "debt": 90
   },
   {
    "date": "2026-10-26",
    "fuel": 856,
    "tariffs": 2664,
-   "debt": 130
+   "debt": 90
   },
   {
    "date": "2026-11-02",
    "fuel": 888,
    "tariffs": 2696,
-   "debt": 130
+   "debt": 90
   },
   {
    "date": "2026-11-09",
    "fuel": 917,
    "tariffs": 2728,
-   "debt": 129
+   "debt": 90
   },
   {
    "date": "2026-11-16",
    "fuel": 942,
    "tariffs": 2759,
-   "debt": 129
+   "debt": 91
   },
   {
    "date": "2026-11-23",
    "fuel": 964,
    "tariffs": 2791,
-   "debt": 128
+   "debt": 91
   },
   {
    "date": "2026-11-30",
    "fuel": 983,
    "tariffs": 2823,
-   "debt": 128
+   "debt": 91
   },
   {
    "date": "2026-12-07",
    "fuel": 1001,
    "tariffs": 2854,
-   "debt": 128
+   "debt": 92
   },
   {
    "date": "2026-12-14",
    "fuel": 1016,
    "tariffs": 2886,
-   "debt": 127
+   "debt": 92
   }
  ],
  "sensitivity": {
@@ -1304,10 +1304,10 @@
   "tariffs_reported_months_only": 2822,
   "tariffs_75pct_passthrough": 2170,
   "tariffs_yale_rate_2026_only": 1055,
-  "debt_nominal_dollar_increase": 2010,
-  "debt_mortgage_ratio_only": 512,
-  "debt_consumer_ratio_only": -387,
-  "debt_consumer_only": 509,
+  "debt_nominal_dollar_increase": 1964,
+  "debt_mortgage_ratio_only": 504,
+  "debt_consumer_ratio_only": -410,
+  "debt_consumer_only": 478,
   "households_135m": {
    "refund_boost": 369,
    "tariff_cost": 2830
@@ -1317,7 +1317,7 @@
   "fuel_latest_week": "2026-12-14",
   "mortgage_latest_week": "2026-12-10",
   "customs_reported_through": "2026-11-30",
-  "debt_service_quarter": "2026Q2",
+  "debt_service_quarter": "2026Q3",
   "interest_payments_month": "2026-10",
   "originations_reported_through": "2026Q2",
   "cpi_latest_month": "2026-11-01",
