@@ -1,23 +1,23 @@
 {
- "built_at": "2026-12-30T23:29:28",
- "as_of": "2026-12-30",
+ "built_at": "2026-12-31T20:36:07",
+ "as_of": "2026-12-31",
  "ledger_start": "2025-01-20",
  "households_millions": 132.0,
  "headline": {
   "refund_boost": 377,
   "fuel_cost": 1042,
-  "tariff_cost": 2958,
+  "tariff_cost": 2962,
   "debt_cost": 94,
-  "debt_cost_nominal": 2045,
-  "total_cost": 4094,
-  "net": -3717,
-  "cost_per_refund_dollar": 10.86,
+  "debt_cost_nominal": 2050,
+  "total_cost": 4098,
+  "net": -3721,
+  "cost_per_refund_dollar": 10.87,
   "aggregate": {
    "refund_boost_billion": 49.78,
    "fuel_billion": 137.4,
-   "tariff_billion": 390.4,
-   "debt_billion": 12.4,
-   "debt_nominal_billion": 269.9
+   "tariff_billion": 391.0,
+   "debt_billion": 12.5,
+   "debt_nominal_billion": 270.6
   }
  },
  "refunds": {
@@ -253,12 +253,12 @@
   ]
  },
  "tariffs": {
-  "per_household": 2958,
-  "aggregate_billion": 390.4,
+  "per_household": 2962,
+  "aggregate_billion": 391.0,
   "reported_billion": 372.5,
   "reported_through": "2026-11-30",
-  "nowcast_days": 30,
-  "nowcast_billion": 17.9,
+  "nowcast_days": 31,
+  "nowcast_billion": 18.5,
   "daily_rate_per_household": 4.52,
   "annualized_per_household": 1651,
   "months_elapsed": 22.9,
@@ -267,7 +267,7 @@
   "refunds_to_importers_per_household": 1133,
   "yale_annual": 1100.0,
   "yale_vintage": "2026-08-24",
-  "yale_accrued_2026": 1097,
+  "yale_accrued_2026": 1100,
   "monthly": [
    {
     "month": "2025-01",
@@ -410,16 +410,16 @@
   ]
  },
  "debt": {
-  "per_household": 2045,
-  "aggregate_billion": 269.9,
+  "per_household": 2050,
+  "aggregate_billion": 270.6,
   "ratio_only_per_household": 94,
-  "ratio_only_billion": 12.4,
+  "ratio_only_billion": 12.5,
   "mortgage_ratio_only_per_household": 515,
-  "consumer_ratio_only_per_household": -420,
+  "consumer_ratio_only_per_household": -421,
   "ratio_only_annual_billion": 1.9,
   "mortgage_ratio_only_annual_billion": 36.7,
-  "mortgage_per_household": 1538,
-  "consumer_per_household": 506,
+  "mortgage_per_household": 1542,
+  "consumer_per_household": 508,
   "annual_increase_billion": 241.8,
   "annual_increase_per_household": 1832,
   "latest_published_quarter": "2026Q3",
@@ -510,44 +510,44 @@
     "annual_billion": 2716.5,
     "increase_annual_billion": 241.8,
     "ratio_only_increase_annual_billion": 1.9,
-    "share_elapsed": 0.99
+    "share_elapsed": 1.0
    }
   ]
  },
  "mortgage": {
-  "per_household_annual": 29,
+  "per_household_annual": 31,
   "per_household_paid": 4,
-  "committed_annual_billion": 3.89,
-  "paid_to_date_billion": 0.58,
-  "originations_counted_billion": 1510.3,
-  "latest_rate": 7.21,
-  "latest_week": "2026-12-24",
+  "committed_annual_billion": 4.12,
+  "paid_to_date_billion": 0.59,
+  "originations_counted_billion": 1545.2,
+  "latest_rate": 7.25,
+  "latest_week": "2026-12-31",
   "pre_war_low": 5.98,
   "primary": {
    "name": "MBA Mortgage Finance Forecast (pre-war, Dec 2025 / Feb 2026 vintage)",
-   "committed_annual_billion": 3.89,
-   "paid_to_date_billion": 0.58,
-   "per_household_annual": 29,
+   "committed_annual_billion": 4.12,
+   "paid_to_date_billion": 0.59,
+   "per_household_annual": 31,
    "per_household_paid": 4,
-   "originations_counted_billion": 1510.3
+   "originations_counted_billion": 1545.2
   },
   "alt": {
    "name": "Fannie Mae Housing Forecast (February 2026 vintage)",
-   "committed_annual_billion": 8.13,
-   "paid_to_date_billion": 2.25,
-   "per_household_annual": 62,
+   "committed_annual_billion": 8.47,
+   "paid_to_date_billion": 2.27,
+   "per_household_annual": 64,
    "per_household_paid": 17,
-   "originations_counted_billion": 1510.3
+   "originations_counted_billion": 1545.2
   },
   "example_loan": 330000,
   "example": {
    "primary": {
     "forecast": 6.4,
-    "extra_monthly": 178
+    "extra_monthly": 187
    },
    "alt": {
     "forecast": 6.0,
-    "extra_monthly": 264
+    "extra_monthly": 273
    }
   },
   "fixed_share": 0.9,
@@ -1322,20 +1322,20 @@
   "fuel_gasoline_only": 558,
   "fuel_brown_published": 770,
   "tariffs_reported_months_only": 2822,
-  "tariffs_75pct_passthrough": 2218,
-  "tariffs_yale_rate_2026_only": 1097,
-  "debt_nominal_dollar_increase": 2045,
+  "tariffs_75pct_passthrough": 2222,
+  "tariffs_yale_rate_2026_only": 1100,
+  "debt_nominal_dollar_increase": 2050,
   "debt_mortgage_ratio_only": 515,
-  "debt_consumer_ratio_only": -420,
-  "debt_consumer_only": 506,
+  "debt_consumer_ratio_only": -421,
+  "debt_consumer_only": 508,
   "households_135m": {
    "refund_boost": 369,
-   "tariff_cost": 2892
+   "tariff_cost": 2896
   }
  },
  "freshness": {
   "fuel_latest_week": "2026-12-28",
-  "mortgage_latest_week": "2026-12-24",
+  "mortgage_latest_week": "2026-12-31",
   "customs_reported_through": "2026-11-30",
   "debt_service_quarter": "2026Q3",
   "interest_payments_month": "2026-11",
